@@ -8,7 +8,7 @@
     backgroundAlpha:30, //数据条透明度（0完全透明 100不透明）
     useJobColor:false,  //使用职业颜色（false:职能颜色）
     orderByJob:false, //根据职业排序（false:使用排序列排序，例如dps）
-    jobColor={ //职业颜色配置
+    jobColor:{ //职业颜色配置
         Blm:"#A579D6", //黑魔
         Mnk:"#d69c00", //武僧
         Sam:"#e46d04", //武士
