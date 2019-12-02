@@ -1,3 +1,26 @@
+# 推荐配置
+### 极简配置
+![极简配置](https://ccinos.gitee.io/act_dps_show/readme/sortbyjob.png)
+```json
+{"nameColumnWidth":20,"series":[{"name":"伤害","showColumnHeader":true,"columns":[
+{"name":"DPS","value":"dps","round":true,"size":"25","textAlign":"center"},
+{"name":"HPS","value":"enchps","prefix":"","size":"25","round":true,"textAlign":"center"},
+{"name":"死","value":"deaths","suffix":"","textAlign":"center","size":"20"}],
+"orderBy":0,"orderAsc":false}]}
+```
+---
+### 综合显示
+![默认样式](https://ccinos.gitee.io/act_dps_show/readme/default.png)
+```json
+{"nameColumnWidth":30,"series":[{"name":"综合","columns":
+[{"value":"dps","name":"DPS","round":true,"size":"15","textAlign":"center"},
+{"name":"HPS","value":"enchps","round":true,"size":"15","textAlign":"center"},
+{"name":"过量","value":"OverHealPct","prefix":"过","size":"12","textAlign":"center"},
+{"name":"承伤","value":"damagetaken-*","prefix":"承","size":"12","textAlign":"center"},
+{"name":"倒地","value":"deaths","suffix":"死","textAlign":"center","size":"10"}],
+"orderBy":0,"orderAsc":false}]}
+```
+
 # 配置详解
 
 ```javascript
@@ -34,7 +57,7 @@
         background:"rgba(0,0,0,0.2)" //整体背景颜色
     },
     series:[{ //系列
-            name:"伤害", //系列名
+            name:"伤害", //系列名（如果有多个系列，则会在标题上显示可点击切换的系列名）
             columns:[{ //系列字段
                     name:"DPS", //字段名（如果显示列标题，则会显示在最上面）
                     value:"dps", //显示属性
@@ -61,6 +84,7 @@
             orderAsc:false, //true从小到大 false从大到小
         },{
             name:"奶量",
+            showColumnHeader:true, //该系列强制显示标题
             columns:[{
                     name:"HPS",
                     value:"enchps",
@@ -89,3 +113,4 @@
     ]
 }
 ```
+
